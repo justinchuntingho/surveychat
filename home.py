@@ -105,7 +105,8 @@ Do your best to guess which party they would most likely support.
 '''
 conversation = client.conversations.create()
 conversation_id = conversation.id
-VECTOR_STORE_ID = 'vs_699ffbf1a80c819196c39358e6c802a3'
+# VECTOR_STORE_ID = 'vs_699ffbf1a80c819196c39358e6c802a3'
+VECTOR_STORE_ID = 'vs_69aa9208eda881918e99651877600b08' # Using Chris's API key.
 
 
 st.sidebar.title("🤖 ascorchat")
